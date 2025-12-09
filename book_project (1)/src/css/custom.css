@@ -1,0 +1,208 @@
+/* Modern Tech-Inspired Theme for Physical AI & Humanoid Robotics Textbook */
+:root {
+  /* Primary Colors - Cyber Blue Gradient */
+  --ifm-color-primary: #2563eb; /* Modern indigo blue */
+  --ifm-color-primary-dark: #1d4ed8;
+  --ifm-color-primary-darker: #1a41bf;
+  --ifm-color-primary-darkest: #15349c;
+  --ifm-color-primary-light: #3b82f6;
+  --ifm-color-primary-lighter: #60a5fa;
+  --ifm-color-primary-lightest: #93c5fd;
+
+  /* Secondary Colors - Tech Accent */
+  --ifm-color-secondary: #8b5cf6; /* Purple accent */
+  --ifm-color-secondary-dark: #7c3aed;
+  --ifm-color-secondary-light: #a78bfa;
+
+  /* Success, Warning, Danger */
+  --ifm-color-success: #10b981; /* Emerald */
+  --ifm-color-info: #0ea5e9; /* Sky blue */
+  --ifm-color-warning: #f59e0b; /* Amber */
+  --ifm-color-danger: #ef4444; /* Red */
+
+  /* Backgrounds */
+  --ifm-background-color: #ffffff;
+  --ifm-background-surface-color: #f9fafb;
+  --ifm-background-gradient-start: #f0f9ff;
+  --ifm-background-gradient-end: #e0f2fe;
+
+  /* Text Colors */
+  --ifm-font-color-base: #1f2937;
+  --ifm-font-color-base-inverse: #ffffff;
+  --ifm-font-color-secondary: #6b7280;
+  --ifm-font-color-muted: #9ca3af;
+
+  /* Borders */
+  --ifm-border-color: #e5e7eb;
+  --ifm-border-radius: 12px;
+  --ifm-border-radius-medium: 8px;
+  --ifm-border-radius-small: 4px;
+
+  /* Shadows */
+  --ifm-global-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --ifm-global-shadow-lw: 0 2px 4px -1px rgba(0, 0, 0, 0.1);
+  --ifm-global-shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  --ifm-global-shadow-tl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  --ifm-global-shadow-xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+
+  /* Spacing */
+  --ifm-spacing-horizontal: 2rem;
+  --ifm-spacing-vertical: 2rem;
+
+  /* Code */
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(37, 99, 235, 0.1);
+
+  /* Animation */
+  --ifm-transition-fast: all 0.2s ease;
+  --ifm-transition-medium: all 0.3s ease;
+  --ifm-transition-slow: all 0.5s ease;
+}
+
+/* Dark mode theme */
+[data-theme='dark'] {
+  /* Primary Colors - Lighter for contrast */
+  --ifm-color-primary: #60a5fa; /* Light blue */
+  --ifm-color-primary-dark: #3b82f6;
+  --ifm-color-primary-darker: #2563eb;
+  --ifm-color-primary-darkest: #1d4ed8;
+  --ifm-color-primary-light: #93c5fd;
+  --ifm-color-primary-lighter: #bfdbfe;
+  --ifm-color-primary-lightest: #dbeafe;
+
+  /* Secondary Colors - Lighter purple */
+  --ifm-color-secondary: #a78bfa; /* Light purple */
+  --ifm-color-secondary-dark: #8b5cf6;
+  --ifm-color-secondary-light: #c4b5fd;
+
+  /* Dark mode specific colors */
+  --ifm-background-color: #0f172a; /* Dark slate */
+  --ifm-background-surface-color: #1e293b;
+  --ifm-background-gradient-start: #1e293b;
+  --ifm-background-gradient-end: #334155;
+
+  /* Text Colors */
+  --ifm-font-color-base: #f1f5f9; /* Light gray-blue */
+  --ifm-font-color-secondary: #cbd5e1;
+  --ifm-font-color-muted: #94a3b8;
+
+  /* Borders */
+  --ifm-border-color: #334155;
+
+  /* Success, Warning, Danger */
+  --ifm-color-success: #34d399; /* Light emerald */
+  --ifm-color-info: #7dd3fc; /* Light sky */
+  --ifm-color-warning: #fbbf24; /* Light amber */
+  --ifm-color-danger: #f87171; /* Light red */
+
+  --docusaurus-highlighted-code-line-bg: rgba(96, 165, 250, 0.2);
+}
+
+/* Global font styling */
+html {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* Enhanced focus states for accessibility */
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--ifm-background-surface-color);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ifm-color-primary-lighter);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ifm-color-primary);
+}
+
+/* Custom footer styling */
+.footer {
+  background: linear-gradient(135deg, var(--ifm-color-primary-darker) 0%, var(--ifm-color-secondary-dark) 100%) !important;
+  padding: 4rem 0 2rem 0 !important;
+  color: white;
+}
+
+.footer__title {
+  color: white;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+}
+
+.footer__link-item {
+  color: rgba(255, 255, 255, 0.85);
+  transition: var(--ifm-transition-fast);
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.footer__link-item:hover {
+  color: white;
+  transform: translateX(5px);
+}
+
+.footer__links {
+  margin-bottom: 2.5rem;
+}
+
+.footer__copyright {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.9rem;
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 2rem;
+}
+
+.footer__copyright a {
+  color: rgba(255, 255, 255, 0.9);
+  text-decoration: underline;
+}
+
+.footer__copyright a:hover {
+  color: white;
+}
+
+/* Dark mode footer styling */
+[data-theme='dark'] .footer {
+  background: linear-gradient(135deg, var(--ifm-color-primary-darkest) 0%, var(--ifm-color-secondary-dark) 100%) !important;
+}
+
+/* Newsletter/signup section in footer */
+.footer__bottom {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+/* Responsive footer */
+@media (max-width: 768px) {
+  .footer {
+    padding: 3rem 0 1.5rem 0 !important;
+  }
+
+  .footer__links {
+    margin-bottom: 2rem;
+  }
+}
